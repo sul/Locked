@@ -2,7 +2,7 @@ Pod::Spec.new do |s|
   s.name         = "Locked"
   s.version      = "1.0.0"
   s.summary      = "A thread-safe wrapper around a value."
-  s.homepage     = "https://github.com/sul/Protector"
+  s.homepage     = "https://github.com/sul/Locked"
   s.license      = "MIT"
   s.author       = "Leo"
   s.ios.deployment_target      = "12.0"
@@ -10,7 +10,7 @@ Pod::Spec.new do |s|
   s.tvos.deployment_target     = "12.0"
   s.watchos.deployment_target  = "4.0"
   s.visionos.deployment_target = "1.0"
-  s.source       = { :git => "https://github.com/sul/Protector.git", :tag => s.version }
+  s.source       = { :git => "https://github.com/sul/Locked.git", :tag => s.version }
   s.requires_arc = true
   s.swift_version  = "5.0"
   s.source_files = "Sources/*.{swift}"
